@@ -180,6 +180,51 @@ http://127.0.0.1:5000
 
 ---
 
+## 📊 Dataset Information
+
+This project uses the **Medical Appointment No-Show Dataset** to predict whether a patient will attend or miss a scheduled healthcare appointment.
+
+### 📁 Dataset Name:
+
+**Medical Appointment No Shows**
+
+### 🔗 Source:
+
+Kaggle – Medical Appointment No Shows Dataset
+(https://www.kaggle.com/datasets/joniarroba/noshowappointments)
+
+
+### 📌 Dataset Description:
+
+The dataset contains **110,527 medical appointment records** with the following attributes:
+
+* Patient ID
+* Appointment ID
+* Gender
+* Age
+* Scheduled Day
+* Appointment Day
+* Neighbourhood
+* Scholarship (Government support)
+* Hypertension
+* Diabetes
+* Alcoholism
+* Handicap
+* SMS Received
+* No-show (Target variable)
+
+### 🎯 Target Variable:
+
+* **No-show = Yes** → Patient missed appointment
+* **No-show = No** → Patient attended appointment
+
+### ⚙️ Feature Engineering Performed:
+
+* Waiting Time (Appointment Day − Scheduled Day)
+* Encoding categorical variables
+* Data cleaning and preprocessing
+
+---
 # 🔮 Future Enhancements
 
 * Hyperparameter tuning for improved accuracy
